@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F3FA">
+
+    <!-- Page Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lost and Found Items"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2D2D2D"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Small subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Search, filter, and view reported items"
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_marginBottom="18dp" />
+
+    <!-- Search Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:background="@drawable/card_background"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/editSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search by name, category, lost or found"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:singleLine="true"
+            android:background="@drawable/input_background"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SEARCH / FILTER"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6F52B5"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnShowAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SHOW ALL ITEMS"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8066C2" />
+
+    </LinearLayout>
+
+    <!-- List Section Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Available Items"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#2D2D2D"
+        android:layout_marginBottom="8dp" />
+
+    <!-- List Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:background="@drawable/card_background">
+
+        <ListView
+            android:id="@+id/listItems"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#DDDDDD"
+            android:dividerHeight="1dp"
+            android:padding="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

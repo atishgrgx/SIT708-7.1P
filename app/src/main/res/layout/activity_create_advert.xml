@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F3FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create a New Advert"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2D2D2D"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add details about the lost or found item"
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Main Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/card_background"
+            android:layout_marginBottom="18dp">
+
+            <!-- Section Label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Advert Type"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D2D2D"
+                android:layout_marginBottom="8dp" />
+
+            <RadioGroup
+                android:id="@+id/radioGroupPostType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="18dp">
+
+                <RadioButton
+                    android:id="@+id/radioLost"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Lost"
+                    android:textColor="#333333"
+                    android:checked="true"
+                    android:layout_marginEnd="24dp" />
+
+                <RadioButton
+                    android:id="@+id/radioFound"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Found"
+                    android:textColor="#333333" />
+            </RadioGroup>
+
+            <!-- Contact Details -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Contact Details"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D2D2D"
+                android:layout_marginBottom="10dp" />
+
+            <EditText
+                android:id="@+id/editName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Name"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="@drawable/input_background"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/editPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Phone"
+                android:inputType="phone"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="@drawable/input_background"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Item Details -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Item Details"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D2D2D"
+                android:layout_marginBottom="10dp" />
+
+            <EditText
+                android:id="@+id/editDescription"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:hint="Description"
+                android:gravity="top"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="@drawable/input_background"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/editDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Date"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="@drawable/input_background"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/editLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Location"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="@drawable/input_background"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/editCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Category e.g. Electronics, Pets, Wallets"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="@drawable/input_background"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Image Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Item Image"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D2D2D"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnChooseImage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CHOOSE IMAGE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#8066C2"
+                android:layout_marginBottom="12dp" />
+
+            <ImageView
+                android:id="@+id/imagePreview"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:scaleType="centerCrop"
+                android:background="@drawable/image_preview_background"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/textImageStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No image selected"
+                android:textSize="13sp"
+                android:textColor="#777777"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btnSaveAdvert"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SAVE ADVERT"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6F52B5" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
