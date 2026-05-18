@@ -10,7 +10,7 @@ public class Database extends SQLiteOpenHelper {
 
     // Database name and version
     private static final String DATABASE_NAME = "lost_found.db";
-    private static final int DATABASE_VERSION = 1;
+    private static final int DATABASE_VERSION = 2;
 
     // Table name
     public static final String TABLE_NAME = "items";
@@ -26,6 +26,8 @@ public class Database extends SQLiteOpenHelper {
     public static final String COL_CATEGORY = "category";
     public static final String COL_IMAGE_PATH = "imagePath";
     public static final String COL_TIMESTAMP = "timestamp";
+    public static final String COL_LATITUDE = "latitude";
+    public static final String COL_LONGITUDE = "longitude";
 
     public Database(Context context) {
         super(context, DATABASE_NAME, null, DATABASE_VERSION);
@@ -44,7 +46,9 @@ public class Database extends SQLiteOpenHelper {
                 COL_LOCATION + " TEXT, " +
                 COL_CATEGORY + " TEXT, " +
                 COL_IMAGE_PATH + " TEXT, " +
-                COL_TIMESTAMP + " LONG)";
+                COL_TIMESTAMP + " LONG, " +
+                COL_LATITUDE + " REAL, " +
+                COL_LONGITUDE + " REAL)";
 
         db.execSQL(createTable);
     }
@@ -60,7 +64,7 @@ public class Database extends SQLiteOpenHelper {
     // Insert one advert into database
     public boolean insertItem(String postType, String name, String phone, String description,
                               String date, String location, String category, String imagePath,
-                              long timestamp) {
+                              long timestamp, double latitude, double longitude) {
 
         SQLiteDatabase db = this.getWritableDatabase();
 
@@ -74,6 +78,8 @@ public class Database extends SQLiteOpenHelper {
         values.put(COL_CATEGORY, category);
         values.put(COL_IMAGE_PATH, imagePath);
         values.put(COL_TIMESTAMP, timestamp);
+        values.put(COL_LATITUDE, latitude);
+        values.put(COL_LONGITUDE, longitude);
 
         long result = db.insert(TABLE_NAME, null, values);
 

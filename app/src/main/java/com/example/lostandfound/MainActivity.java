@@ -11,6 +11,8 @@ public class MainActivity extends AppCompatActivity {
     Button btnCreateAdvert;
     Button btnShowItems;
 
+    Button btnShowMap;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -19,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
         // Connect buttons from XML to Java
         btnCreateAdvert = findViewById(R.id.btnCreateAdvert);
         btnShowItems = findViewById(R.id.btnShowItems);
+        btnShowMap = findViewById(R.id.btnShowMap);
 
         // Open create advert screen
         btnCreateAdvert.setOnClickListener(v -> {
@@ -29,6 +32,12 @@ public class MainActivity extends AppCompatActivity {
         // Open item list screen
         btnShowItems.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, ItemListActivity.class);
+            startActivity(intent);
+        });
+
+        // Opening the MAP
+        btnShowMap.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, MapsActivity.class);
             startActivity(intent);
         });
     }

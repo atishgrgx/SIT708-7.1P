@@ -116,12 +116,12 @@
                 android:id="@+id/editDescription"
                 android:layout_width="match_parent"
                 android:layout_height="110dp"
-                android:hint="Description"
-                android:gravity="top"
-                android:textSize="14sp"
-                android:padding="12dp"
+                android:layout_marginBottom="12dp"
                 android:background="@drawable/input_background"
-                android:layout_marginBottom="12dp" />
+                android:gravity="top"
+                android:hint="Description"
+                android:padding="12dp"
+                android:textSize="14sp" />
 
             <EditText
                 android:id="@+id/editDate"
@@ -141,6 +141,13 @@
                 android:textSize="14sp"
                 android:padding="12dp"
                 android:background="@drawable/input_background"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btnGetCurrentLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GET CURRENT LOCATION"
                 android:layout_marginBottom="12dp" />
 
             <EditText
